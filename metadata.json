@@ -1,0 +1,6 @@
+{
+  "name": "Dinh Dưỡng Thuần Chay Đúng Cách",
+  "description": "Cẩm nang dinh dưỡng chay khoa học cho mọi lứa tuổi, tích hợp công cụ lập thực đơn và trợ lý AI thông minh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
